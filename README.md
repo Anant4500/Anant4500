@@ -1,4 +1,4 @@
-# Hi, I'm Anant 👋
+![Anant Patil](https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=160&section=header&text=Anant%20Patil&fontColor=ffffff)
 
 I build full-stack web apps with React, Python and TypeScript.
 
